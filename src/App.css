@@ -1,0 +1,430 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  color: #2c3e50;
+}
+
+/* Admin Container Styles */
+.admin-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 100px 20px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-box {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 100%;
+}
+
+.logo {
+  font-size: 3em;
+  margin-bottom: 20px;
+}
+
+.auth-box h2 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+  font-size: 1.8em;
+}
+
+.subtitle {
+  color: #7f8c8d;
+  margin-bottom: 30px;
+  font-size: 1.1em;
+}
+
+.password-input {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #e1e5e9;
+  border-radius: 10px;
+  font-size: 1.1em;
+  margin-bottom: 20px;
+  text-align: center;
+  transition: border-color 0.3s;
+}
+
+.password-input:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+.login-btn {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.1em;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%;
+  transition: background 0.3s;
+}
+
+.login-btn:hover {
+  background: #2980b9;
+}
+
+.error {
+  color: #e74c3c;
+  margin-top: 15px;
+  font-size: 0.9em;
+}
+
+.security-note {
+  margin-top: 25px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  font-size: 0.9em;
+  color: #6c757d;
+}
+
+/* Admin Dashboard Styles */
+.admin-dashboard {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 80px 20px 20px;
+  min-height: 100vh;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 30px;
+  color: white;
+}
+
+.dashboard-header h1 {
+  font-size: 2.2em;
+  margin-bottom: 10px;
+}
+
+.dashboard-header p {
+  font-size: 1.1em;
+  opacity: 0.9;
+}
+
+.status-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+  text-align: center;
+  margin-bottom: 20px;
+  border: 3px solid;
+}
+
+.status-waiting {
+  border-color: #3498db;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.status-incoming {
+  border-color: #f39c12;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+}
+
+.status-connected {
+  border-color: #27ae60;
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  color: white;
+}
+
+.status-icon {
+  font-size: 4em;
+  margin-bottom: 20px;
+}
+
+.status-card h2 {
+  margin: 0 0 10px 0;
+  font-size: 1.8em;
+}
+
+.status-message {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+.call-duration {
+  font-size: 2em;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+  min-width: 140px;
+}
+
+.btn-answer {
+  background: #27ae60;
+  color: white;
+}
+
+.btn-reject {
+  background: #e74c3c;
+  color: white;
+}
+
+.btn-disconnect {
+  background: #e74c3c;
+  color: white;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.stat-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 2em;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.stat-label {
+  color: #7f8c8d;
+  font-size: 0.9em;
+}
+
+.admin-info {
+  text-align: center;
+  margin-top: 30px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 10px;
+  font-size: 0.9em;
+  color: #6c757d;
+}
+
+/* Caller Container Styles */
+.caller-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 80px 15px 20px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.call-box {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  border: 2px solid #e1e5e9;
+  width: 100%;
+}
+
+.calling {
+  border-color: #ffd700;
+}
+
+.connected {
+  border-color: #4CAF50;
+}
+
+.busy {
+  border-color: #ff6b6b;
+}
+
+.call-box h3 {
+  margin: 0 0 10px 0;
+  color: #2c3e50;
+  font-size: 1.4em;
+}
+
+.call-box p {
+  color: #7f8c8d;
+  margin: 10px 0 20px 0;
+}
+
+.call-btn {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.1em;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: bold;
+  margin: 10px 0;
+  width: 100%;
+  transition: all 0.3s;
+}
+
+.call-btn:hover {
+  background: #45a049;
+  transform: translateY(-2px);
+}
+
+.cancel-btn, .end-btn, .retry-btn {
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 15px;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.retry-btn {
+  background: #3498db;
+}
+
+.cancel-btn:hover, .end-btn:hover {
+  background: #e74c3c;
+  transform: translateY(-2px);
+}
+
+.retry-btn:hover {
+  background: #2980b9;
+  transform: translateY(-2px);
+}
+
+.pulse-ring {
+  font-size: 3em;
+  margin: 20px 0;
+}
+
+.connected-icon {
+  font-size: 3em;
+  margin: 15px 0;
+}
+
+.busy-icon {
+  font-size: 3em;
+  margin: 15px 0;
+}
+
+.duration {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #2c3e50;
+  margin: 10px 0;
+}
+
+.fun-text {
+  margin: 15px 0;
+  color: #95a5a6;
+}
+
+.fun-text small {
+  font-style: italic;
+}
+
+.error-banner {
+  background: #e74c3c;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .admin-container, .caller-container {
+    padding: 60px 15px 20px;
+  }
+  
+  .auth-box, .call-box {
+    padding: 25px 20px;
+  }
+  
+  .action-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .btn {
+    min-width: auto;
+    width: 100%;
+  }
+  
+  .dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Animation utilities */
+.fade-in {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Loading states */
+.loading {
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+/* Connection status indicators */
+.connection-good {
+  color: #27ae60;
+}
+
+.connection-poor {
+  color: #f39c12;
+}
+
+.connection-bad {
+  color: #e74c3c;
+}
